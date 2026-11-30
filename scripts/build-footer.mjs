@@ -29,7 +29,6 @@ const COLUMNS = [
     links: [
       { href: '#curriculum', label: 'Curriculum', anchor: true },
       { href: '#mentors', label: 'Mentors', anchor: true },
-      { href: '#pricing', label: 'Pricing', anchor: true },
       { href: '#faq', label: 'FAQ', anchor: true },
       { href: 'blog/', label: 'All 34 guides' },
     ],
@@ -82,7 +81,7 @@ for (const c of COLUMNS) {
  * @param prefix  path back to the site root from the page being rendered
  * @param home    path to the homepage, which differs from prefix at the root
  */
-function footer(prefix, home, ctaHref) {
+function footer(prefix, home) {
   const col = (c) => `
     <div>
       <h5>${c.heading}</h5>
@@ -101,7 +100,7 @@ function footer(prefix, home, ctaHref) {
     <div class="ft-brand">
       <div style="margin-bottom:16px"><img src="${prefix}assets/logo-white.svg" alt="Online Model Academy" style="height:26px"></div>
       <div class="tag">Learn how to become a model, from the people who book them. 12 industry professionals across 16 modules, taught by working casting directors, agents and runway producers.</div>
-      <a class="ft-cta" data-cta="footer-enrol" href="${ctaHref}" target="_blank" rel="noopener">All 16 modules · $99 →</a>
+      <a class="ft-cta" href="${KAJABI}/login" target="_blank" rel="noopener">Student log in →</a>
     </div>${COLUMNS.map(col).join('')}
   </div>
   <div class="ft-bot">
@@ -173,21 +172,9 @@ for (const page of targets) {
   const prefix = '../'.repeat(depth);
   const home = depth === 0 ? '' : `${prefix}index.html`;
 
-  // The footer CTA keeps the page's own utm_content so footer enrols stay
-  // attributable to the article that drove them. The homepage deliberately
-  // carries no UTMs, matching how its other CTAs are tagged.
-  const slug =
-    page === 'content/article-template.html'
-      ? '{{SLUG}}'
-      : page === 'blog/index.html'
-        ? 'blog-index'
-        : (page.match(/^blog\/([^/]+)\/index\.html$/)?.[1] ?? null);
-
-  const ctaHref = slug
-    ? `${KAJABI}/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=${slug}__footer`
-    : `${KAJABI}/offers/iJxLGaoD`;
-
-  let updated = original.replace(/<footer class="ft">[\s\S]*?<\/footer>/, footer(prefix, home, ctaHref));
+  // The course is off sale: the footer button is the student log in, not an
+  // enrol link.
+  let updated = original.replace(/<footer class="ft">[\s\S]*?<\/footer>/, footer(prefix, home));
 
   updated = applyCss(updated);
 

@@ -3,13 +3,9 @@
 
   "backendDomain": "https://www.onlinemodel.academy",
 
-  "offers": {
-    "paid": {
-      "id": "iJxLGaoD",
-      "label": "Full course enrolment",
-      "utmCampaign": "enrol_99"
-    }
-  },
+  "_offersComment": "The course is off sale (30 Nov 2026), so no offer is declared and any /offers/ link on a page fails the check. To sell again, add the offer back here and remove the off-sale check in scripts/check-site.mjs.",
+
+  "offers": {},
 
   "paths": {
     "login": "/login",

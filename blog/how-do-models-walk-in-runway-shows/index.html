@@ -77,9 +77,7 @@ button { font:inherit; cursor:pointer; border:none; background:none; color:inher
 .nav-right { display: flex; align-items: center; gap: 18px; }
 .nav-login { font-size: 13px; font-weight: 500; color: var(--ink-soft); text-decoration: none; transition: color .2s; }
 .nav-login:hover { color: var(--ink); }
-.nav-cta { font-size: 13px; font-weight: 600; padding: 10px 20px; border-radius: 100px; background: var(--ink); color: var(--paper); text-decoration: none; transition: background .2s; }
-.nav-cta:hover { background: var(--peach-dk); }
-@media (max-width: 820px) { .nav-links { display: none; } .nav-cta { padding: 8px 16px; font-size: 12px; } .nav-right { gap: 12px; } .nav-login { font-size: 12px; } }
+@media (max-width: 820px) { .nav-links { display: none; } .nav-right { gap: 12px; } }
 /* nav:end */
 
 /* Article */
@@ -122,41 +120,6 @@ h1.title { font-family:var(--serif); font-weight:560; font-size:clamp(34px,5vw,5
 .prose td { border-bottom:1px solid var(--rule); padding:10px 12px; vertical-align:top; }
 .prose hr { border:none; border-top:1px solid var(--rule); margin:2.2em 0; }
 .prose strong { color:var(--ink); }
-
-/* Exit intent */
-#xi[hidden]{display:none}
-#xi{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
-.xi-bd{position:absolute;inset:0;background:rgba(27,23,19,.55)}
-.xi-card{position:relative;background:var(--paper);border-radius:20px;max-width:520px;width:100%;padding:44px 44px 36px;text-align:center;box-shadow:0 30px 80px rgba(27,23,19,.28)}
-.xi-x{position:absolute;top:14px;right:18px;font-size:26px;line-height:1;color:var(--ink-mute)}
-.xi-x:hover{color:var(--ink)}
-.xi-k{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--peach-dk)}
-.xi-card h2{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.12;margin:12px 0 12px;letter-spacing:-.01em}
-.xi-card p{font-size:16px;color:var(--ink-soft);margin:0 0 24px}
-.xi-go{display:inline-block;font-weight:600;font-size:16px;background:var(--peach);color:#fff;padding:15px 32px;border-radius:100px;text-decoration:none}
-.xi-go:hover{background:var(--peach-dk)}
-.xi-t{font-size:12.5px;color:var(--ink-mute);margin-top:18px}
-@media (max-width:899px){#xi{display:none!important}}
-
-/* Inline CTA */
-.inline-cta { background:var(--cream); border:1px solid var(--rule); border-left:3px solid var(--peach); border-radius:0 14px 14px 0; padding:26px 28px; margin:2.4em 0; }
-.inline-cta .k { font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--peach-dk); }
-.inline-cta h3 { font-family:var(--serif); font-weight:600; color:var(--ink); font-size:22px; line-height:1.2; margin:8px 0 8px; }
-.inline-cta p { font-size:15.5px; color:var(--ink-soft); margin:0 0 16px; }
-.inline-cta a.go { display:inline-block; font-weight:600; font-size:15px; background:var(--peach); color:#fff; padding:12px 24px; border-radius:100px; text-decoration:none; }
-.inline-cta a.go:hover { background:var(--peach-dk); }
-.trust { font-size:13px; color:var(--ink-mute); margin-top:22px; }
-
-/* CTA band */
-.cta-band { background:var(--cream); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin-top:48px; }
-.cta-in { max-width:820px; margin:0 auto; padding:64px 32px; text-align:center; }
-.cta-in h2 { font-family:var(--serif); font-weight:600; font-size:clamp(28px,3.6vw,40px); line-height:1.1; letter-spacing:-0.01em; }
-.cta-in p { margin:16px auto 28px; max-width:560px; color:var(--ink-soft); }
-.btn { display:inline-block; font-weight:600; font-size:15.5px; padding:15px 30px; border-radius:100px; text-decoration:none; transition:all .2s; }
-.btn-peach { background:var(--peach); color:#fff; }
-.btn-peach:hover { background:var(--peach-dk); }
-.btn-ghost { border:1.5px solid var(--ink); color:var(--ink); margin-left:12px; }
-.btn-ghost:hover { background:var(--ink); color:var(--paper); }
 
 /* Related + cards */
 .related { max-width:1080px; margin:0 auto; padding:64px 32px 80px; }
@@ -216,13 +179,11 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
     <div class="nav-links">
       <a href="../../index.html#mentors">Mentors</a>
       <a href="../../index.html#curriculum">Curriculum</a>
-      <a href="../../index.html#pricing">Pricing</a>
       <a href="../../index.html#faq">FAQ</a>
       <a class="on" href="../../blog/">Blog</a>
     </div>
     <div class="nav-right">
       <a class="nav-login" href="https://www.onlinemodel.academy/login" target="_blank" rel="noopener">Log in</a>
-      <a class="nav-cta" data-cta="nav-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-do-models-walk-in-runway-shows__nav" target="_blank" rel="noopener">Enrol — $99</a>
     </div>
   </div>
 </nav>
@@ -262,12 +223,7 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
 <p>The default runway expression is neutral, engaged, and awake. Not angry, not blank, not smiling unless the show calls for it. We describe it as thinking about something interesting. The eyes carry the expression while the jaw stays unclenched and the lips soft. A clenched jaw photographs badly and reads as nerves from thirty feet away.</p>
 <h3>The turn</h3>
 <p>At the end of the runway the model pauses, poses or does not depending on the brief, turns, and walks back. The standard turn pivots on the ball of the foot, keeps the shoulders controlled, and re-establishes the stride within one step. Turns are where inexperienced models lose balance, rush, or telegraph relief that the walk down is over, which is exactly why producers watch them closely.</p>
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-do-models-walk-in-runway-shows__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
+
 <h2>The Walk Changes With the Show</h2>
 <p>Here is what almost no beginner article tells you: there is no single correct runway walk. The walk is a service to the clothes, and the brief changes with the designer, the venue, and the collection.</p>
 <p><strong>High fashion ready-to-wear shows</strong> generally want a fast, powerful, neutral walk. Minimal expression, often no posing at the end, just a walk down, a turn, and a walk back. The clothes are the story and the model is the delivery system. This is the walk most people picture from the major fashion weeks.</p>
@@ -284,7 +240,7 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
 <li><strong>Drill turns and pacing.</strong> Practice the end-of-runway turn until it is smooth in both directions, then practice varying speed on command, because that is exactly what a producer will ask for at a fitting or rehearsal.</li>
 <li><strong>Simulate pressure.</strong> Walk for an audience of friends. Walk in a garment with a train, a coat you have to hold closed, a shoe a half size off. Shows throw all of these at you, and models who have rehearsed inconvenience stay calm on the night.</li>
 </ol>
-<p>Consistent daily practice beats occasional marathon sessions. Fifteen focused minutes a day with a camera will transform a walk in weeks. This is the exact progression our runway module teaches on video, drill by drill, the same structure we use to prepare new faces for their first show season. <a href="../../index.html">The runway module is part of our full course</a>, all 16 modules for $99.</p>
+<p>Consistent daily practice beats occasional marathon sessions. Fifteen focused minutes a day with a camera will transform a walk in weeks. This is the exact progression our runway module teaches on video, drill by drill, the same structure we use to prepare new faces for their first show season. <a href="../../index.html">The runway module is part of our course</a>, one of sixteen modules.</p>
 <h2>The Beginner Mistakes We Notice Instantly</h2>
 <p>Ask anyone who runs castings and you will get a nearly identical list. These mark a walk as untrained within the first few steps:</p>
 <ul>
@@ -304,7 +260,7 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
 <p>Your walk gets you considered. The rest of the package gets you booked, which is why your <a href="../how-to-make-a-modeling-portfolio/">modeling portfolio</a> and your understanding of <a href="../how-to-become-a-model/">how the industry actually works</a> matter just as much as technique.</p>
 <h2>Train the Walk With the People Who Run the Shows</h2>
 <p>You can start training your runway walk today with a taped line, a phone camera, and the drills above. What accelerates everything is seeing correct technique demonstrated and knowing which details producers actually care about.</p>
-<p>That is why the Online Model Academy course has a full runway module. Taught by the runway producers and casting directors who run real shows, it covers stride, posture, turns, heel work, and casting preparation on video, step by step. No experience required. <a href="../../index.html">See the course here</a>: alongside the runway, it covers castings, agencies, portfolios, and the business side of a modeling career, all for $99.</p>
+<p>That is why the Online Model Academy course has a full runway module. Taught by the runway producers and casting directors who run real shows, it covers stride, posture, turns, heel work, and casting preparation on video, step by step. No experience required. <a href="../../index.html">See the course here</a>: alongside the runway, it covers castings, agencies, portfolios, and the business side of a modeling career.</p>
 <p>Learn how to become a model. From the people who book them.</p>
 <h2>FAQ: Runway Walk Questions We Hear Most</h2>
 <p><strong>Why do models walk with one foot in front of the other?</strong>
@@ -320,14 +276,6 @@ Weight stays over the ball of the foot, steps land under control rather than str
 <p><strong>Can I practice a runway walk at home?</strong>
 Yes, and you should. Tape a straight line on the floor, film yourself from the front and side, and drill posture, stride, arms, and turns in short daily sessions. Our runway module gives you the full drill progression on video.</p>
 </main>
-<section class="cta-band">
-  <div class="cta-in">
-    <h2>Learn it from the people who book models</h2>
-    <p>Sixteen modules, twelve mentors, 81 lessons. One payment of $99, with a seven-day money-back guarantee.</p>
-    <a class="btn btn-peach" data-cta="end-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-do-models-walk-in-runway-shows__end" target="_blank" rel="noopener">Enrol — $99 →</a>
-    <div class="trust">12 industry mentors &middot; 16 modules &middot; Taught by working casting directors, runway producers and agents</div>
-  </div>
-</section>
 <section class="related">
   <h4>Keep reading</h4>
   <div class="cards"><a class="card" href="../model-casting-calls/">
@@ -361,11 +309,11 @@ Yes, and you should. Tape a straight line on the floor, film yourself from the f
     <div class="ft-brand">
       <div style="margin-bottom:16px"><img src="../../assets/logo-white.svg" alt="Online Model Academy" style="height:26px"></div>
       <div class="tag">Learn how to become a model, from the people who book them. 12 industry professionals across 16 modules, taught by working casting directors, agents and runway producers.</div>
-      <a class="ft-cta" data-cta="footer-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-do-models-walk-in-runway-shows__footer" target="_blank" rel="noopener">All 16 modules · $99 →</a>
+      <a class="ft-cta" href="https://www.onlinemodel.academy/login" target="_blank" rel="noopener">Student log in →</a>
     </div>
     <div>
       <h5>Course</h5>
-      <ul><li><a href="../../index.html#curriculum">Curriculum</a></li><li><a href="../../index.html#mentors">Mentors</a></li><li><a href="../../index.html#pricing">Pricing</a></li><li><a href="../../index.html#faq">FAQ</a></li><li><a href="../../blog/">All 71 guides</a></li></ul>
+      <ul><li><a href="../../index.html#curriculum">Curriculum</a></li><li><a href="../../index.html#mentors">Mentors</a></li><li><a href="../../index.html#faq">FAQ</a></li><li><a href="../../blog/">All 71 guides</a></li></ul>
     </div>
     <div>
       <h5>Start here</h5>
@@ -391,40 +339,5 @@ Yes, and you should. Tape a straight line on the floor, film yourself from the f
     </div>
   </div>
 </footer>
-
-<div id="xi" role="dialog" aria-modal="true" aria-labelledby="xi-h" hidden>
-  <div class="xi-bd"></div>
-  <div class="xi-card">
-    <button class="xi-x" aria-label="Close">&times;</button>
-    <div class="xi-k">Before you go</div>
-    <h2 id="xi-h">All sixteen modules for $99</h2>
-    <p>Taught by the casting directors, agents and runway producers who book models. One payment, and seven days to change your mind.</p>
-    <a class="xi-go" data-cta="exit-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-do-models-walk-in-runway-shows__exit" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-    <div class="xi-t">12 industry mentors &middot; 16 modules &middot; Taught by working casting directors, runway producers and agents</div>
-  </div>
-</div>
-<script>
-(function(){
-  var m=document.getElementById('xi'); if(!m) return;
-  var shown=false;
-  function ga(n,p){ if(window.gtag) gtag('event',n,p||{}); }
-  function open(){
-    if(shown||window.innerWidth<900) return;
-    try{ if(sessionStorage.getItem('xi_seen')) return; sessionStorage.setItem('xi_seen','1'); }catch(e){}
-    shown=true; m.hidden=false; ga('exit_intent_shown',{article:'how-do-models-walk-in-runway-shows'});
-    var b=m.querySelector('.xi-x'); if(b) b.focus();
-  }
-  function close(){ m.hidden=true; }
-  document.addEventListener('mouseout',function(e){
-    if(!e.relatedTarget && !e.toElement && e.clientY<=0) open();
-  });
-  m.querySelector('.xi-x').addEventListener('click',close);
-  m.querySelector('.xi-bd').addEventListener('click',close);
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
-  document.querySelectorAll('[data-cta]').forEach(function(el){
-    el.addEventListener('click',function(){ ga('cta_click',{cta:el.getAttribute('data-cta'),article:'how-do-models-walk-in-runway-shows'}); });
-  });
-})();
-</script>
 </body>
 </html>

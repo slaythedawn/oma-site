@@ -123,13 +123,6 @@ export const agenciesAu = [
 </ul>
 <p>Working out which of these is right for you is the whole game, and it is worth reading our <a href="../how-to-choose-a-modeling-agency/">guide to choosing between agencies</a> before you submit to all of them at once.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modelling-agencies-sydney__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 ${openCalls}
 ${submissionSteps}
 ${redFlags}
@@ -143,7 +136,7 @@ ${redFlags}
 <p>What shortens it is arriving prepared: correct digitals, correct stats, the right agencies for your category, and knowing how to behave in a casting. That last one is learnable, and it is most of what separates models who get rebooked from models who get booked once.</p>
 
 <h2>Before You Submit Anywhere</h2>
-<p>Get your digitals right, know your category, shortlist the agencies whose boards you genuinely fit, and understand what happens in a casting room before you are standing in one. Our runway module with Jack Bedwani, who produces Australian Fashion Week, covers the last part in five lessons and the full course is $99.</p>
+<p>Get your digitals right, know your category, shortlist the agencies whose boards you genuinely fit, and understand what happens in a casting room before you are standing in one. Our runway module with Jack Bedwani, who produces Australian Fashion Week, covers the last part in five lessons.</p>
 `,
   },
 
@@ -202,13 +195,6 @@ ${redFlags}
 <li><b>FRM Model Management</b> — Melbourne agency with fashion and commercial boards.</li>
 <li><b>Giant Management</b> — Melbourne agency representing models and talent.</li>
 </ul>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modelling-agencies-melbourne__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 ${openCalls}
 ${submissionSteps}
@@ -271,19 +257,12 @@ ${redFlags}
 </ul>
 <p>Because the Brisbane market is smaller, dual representation is common: signed in Brisbane, also on a Sydney or Melbourne board for bigger campaigns. Check your contract's exclusivity and territory clauses before assuming you can do this — our <a href="../how-to-choose-a-modeling-agency/">agency selection guide</a> explains which clauses matter.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modelling-agencies-brisbane__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 ${openCalls}
 ${submissionSteps}
 ${redFlags}
 
 <h2>Start Here</h2>
-<p>Get your digitals right, be honest about your category, and approach the agencies whose clients actually book your look. Then learn the casting-room craft — it is the difference between one booking and a career. Our runway module covers it, taught by a working fashion week producer. All 16 modules are $99, one payment.</p>
+<p>Get your digitals right, be honest about your category, and approach the agencies whose clients actually book your look. Then learn the casting-room craft — it is the difference between one booking and a career. Our runway module covers it, taught by a working fashion week producer.</p>
 `,
   },
 
@@ -339,13 +318,6 @@ ${redFlags}
 
 <h2>The Interstate Question</h2>
 <p>Sooner or later a Perth-based model asks whether to move east. There is no universal answer, but there is a sensible sequence: build a book and a track record locally first, get comfortable in casting rooms, then approach east coast agencies with evidence rather than potential. Arriving in Sydney with a working portfolio and references is a completely different conversation from arriving with digitals.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modelling-agencies-perth__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 ${openCalls}
 ${submissionSteps}
@@ -414,13 +386,6 @@ ${redFlags}
 <h3>Adelaide</h3>
 <p>The smallest of the mainland markets, primarily commercial and retail, with several small agencies and frequent interstate placement for larger jobs.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modelling-agencies-australia__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>Which Board You Belong On</h2>
 <p>This is the single most useful thing to work out before you contact anyone.</p>
 <ul>
@@ -452,7 +417,7 @@ ${redFlags}
 
 <h2>What Actually Gets You Signed</h2>
 <p>Clean digitals, accurate stats, the right agency for your category, and evidence that you will be easy to work with. Nothing on that list requires money.</p>
-<p>What happens after you are signed is a different skill set: how you walk, how you take direction, how you behave when a casting runs three hours late. That is what our mentors teach, and the runway module with Jack Bedwani — who produces Australian Fashion Week — is five lessons of it, inside a $99 course.</p>
+<p>What happens after you are signed is a different skill set: how you walk, how you take direction, how you behave when a casting runs three hours late. That is what our mentors teach, and the runway module with Jack Bedwani — who produces Australian Fashion Week — is five lessons of it.</p>
 `,
   },
 ];

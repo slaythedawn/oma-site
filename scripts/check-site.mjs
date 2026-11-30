@@ -162,88 +162,42 @@ if (!existsSync(dataPath)) {
   }
 }
 
-// --- the price agrees everywhere it is declared ------------------------------
-// The pricing card shows one price. It is repeated in the Course schema, in the
-// Meta/GA4 conversion events and in assets/data.js, so a price change touches
-// four places. Miss one and the site misreports revenue. The card carries no
-// struck-through anchor price or savings claim; if one is ever reintroduced it
-// must sit above the current price and the savings must be arithmetic.
+// --- the course stays off sale ---------------------------------------------
+// The course was taken off sale on 30 Nov 2026. Nothing served may sell it: no
+// checkout or offer link, no enrol button, no price card, no Offer in the
+// Course schema and no checkout tracking. Most of this came back on its own
+// once before (a price edited in four places), so a reintroduction has to be
+// deliberate: delete this check in the same change that puts a price back.
 {
-  const home = readFileSync(join(ROOT, 'index.html'), 'utf8');
+  const selling = [
+    [/\/offers\/[A-Za-z0-9_-]+/, 'links to a checkout offer'],
+    [/data-cta="[a-z-]*enrol"/, 'carries an enrol CTA'],
+    [/class="(?:nav-cta|price-card|btn-big)"/, 'has an enrol button or price card'],
+    [/\bEnrol(?:\s+now)?\s*[\u2014\u2013-]\s*\$/i, 'shows an "Enrol — $" button'],
+    [/\b(?:begin_checkout|InitiateCheckout)\b/, 'fires checkout tracking'],
+    [/id="pricing"|href="[^"]*#pricing"/, 'has a pricing section or links to one'],
+  ];
+
+  for (const page of pages) {
+    const html = readFileSync(join(ROOT, page), 'utf8');
+    for (const [pattern, what] of selling) {
+      if (pattern.test(html)) fail(page, `${what}, but the course is off sale.`);
+    }
+    for (const [, raw] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      try {
+        const parsed = JSON.parse(raw);
+        if (parsed['@type'] === 'Course' && parsed.offers) {
+          fail(page, 'the Course schema still has an Offer, but the course is off sale.');
+        }
+      } catch {
+        fail(page, 'a JSON-LD block does not parse as JSON.');
+      }
+    }
+  }
+
   const data = existsSync(dataPath) ? readFileSync(dataPath, 'utf8') : '';
-
-  /** The Offer block out of the Course JSON-LD, parsed rather than regexed. */
-  let schemaOffer = null;
-  for (const [, raw] of home.matchAll(
-    /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
-  )) {
-    try {
-      const parsed = JSON.parse(raw);
-      if (parsed['@type'] === 'Course' && parsed.offers) schemaOffer = parsed.offers;
-    } catch {
-      problems.push('index.html: a JSON-LD block does not parse as JSON.');
-    }
-  }
-  if (!schemaOffer) problems.push('index.html: no Offer found in the Course schema.');
-
-  /** Collect "where it is declared" -> value, then complain if they disagree. */
-  const compare = (label, sources) => {
-    const found = new Map(sources.filter(([, value]) => value != null));
-    if (new Set(found.values()).size > 1) {
-      problems.push(
-        `index.html: ${label} disagrees with itself — ` +
-          [...found].map(([where, value]) => `${value} in ${where}`).join(', ') + '.',
-      );
-    }
-    return [...found.values()][0];
-  };
-
-  const num = (match) => (match ? Number(match[1]) : null);
-
-  // What a visitor is charged today.
-  const current = compare('the current price', [
-    ['the pricing card', num(home.match(/<span class="big">\$<em>(\d+)<\/em><\/span>/))],
-    ['the Course schema', schemaOffer ? Number(schemaOffer.price) : null],
-    ['the conversion tracking', num(home.match(/value:\s*(\d+(?:\.\d+)?)/))],
-    ['assets/data.js', num(data.match(/priceCurrent:\s*(\d+(?:\.\d+)?)/))],
-  ]);
-
-  // The struck-through anchor. Deliberately a separate number from the above —
-  // the two are meant to differ, and only each source of the same one must agree.
-  const anchor = compare('the anchor price', [
-    ['the pricing card', num(home.match(/<span class="old">\$(\d+)<\/span>/))],
-    ['assets/data.js', num(data.match(/priceOld:\s*(\d+(?:\.\d+)?)/))],
-  ]);
-
-  // Every conversion event must carry the same value, not just the first.
-  const trackedValues = [...home.matchAll(/value:\s*(\d+(?:\.\d+)?)/g)].map((m) => Number(m[1]));
-  if (new Set(trackedValues).size > 1) {
-    problems.push(
-      `index.html: the conversion events report different values — ${[...new Set(trackedValues)].join(', ')}.`,
-    );
-  }
-
-  // The currency, wherever it is stated.
-  compare('the price currency', [
-    ['the Course schema', schemaOffer?.priceCurrency ?? null],
-    ...[...home.matchAll(/currency:\s*['"]([A-Z]{3})['"]/g)].map((m, i) => [
-      `conversion event ${i + 1}`,
-      m[1],
-    ]),
-  ]);
-
-  // "Save $200 off launch pricing" has to be arithmetic, not a leftover.
-  const claimed = num(home.match(/Save \$(\d+) off/));
-  if (claimed != null && current != null && anchor != null && claimed !== anchor - current) {
-    problems.push(
-      `index.html: the savings claim says $${claimed}, but $${anchor} - $${current} is $${anchor - current}.`,
-    );
-  }
-  if (anchor != null && current != null && anchor <= current) {
-    problems.push(
-      `index.html: the anchor price $${anchor} is not above the current price $${current}, ` +
-        'so the struck-through price reads as a markup rather than a discount.',
-    );
+  if (/price(?:Current|Old)\s*:/.test(data) || /\/offers\/[A-Za-z0-9_-]+/.test(data)) {
+    problems.push('assets/data.js: declares a price or an offer link, but the course is off sale.');
   }
 }
 

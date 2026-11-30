@@ -78,9 +78,7 @@ button { font:inherit; cursor:pointer; border:none; background:none; color:inher
 .nav-right { display: flex; align-items: center; gap: 18px; }
 .nav-login { font-size: 13px; font-weight: 500; color: var(--ink-soft); text-decoration: none; transition: color .2s; }
 .nav-login:hover { color: var(--ink); }
-.nav-cta { font-size: 13px; font-weight: 600; padding: 10px 20px; border-radius: 100px; background: var(--ink); color: var(--paper); text-decoration: none; transition: background .2s; }
-.nav-cta:hover { background: var(--peach-dk); }
-@media (max-width: 820px) { .nav-links { display: none; } .nav-cta { padding: 8px 16px; font-size: 12px; } .nav-right { gap: 12px; } .nav-login { font-size: 12px; } }
+@media (max-width: 820px) { .nav-links { display: none; } .nav-right { gap: 12px; } }
 /* nav:end */
 
 /* Article */
@@ -123,41 +121,6 @@ h1.title { font-family:var(--serif); font-weight:560; font-size:clamp(34px,5vw,5
 .prose td { border-bottom:1px solid var(--rule); padding:10px 12px; vertical-align:top; }
 .prose hr { border:none; border-top:1px solid var(--rule); margin:2.2em 0; }
 .prose strong { color:var(--ink); }
-
-/* Exit intent */
-#xi[hidden]{display:none}
-#xi{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
-.xi-bd{position:absolute;inset:0;background:rgba(27,23,19,.55)}
-.xi-card{position:relative;background:var(--paper);border-radius:20px;max-width:520px;width:100%;padding:44px 44px 36px;text-align:center;box-shadow:0 30px 80px rgba(27,23,19,.28)}
-.xi-x{position:absolute;top:14px;right:18px;font-size:26px;line-height:1;color:var(--ink-mute)}
-.xi-x:hover{color:var(--ink)}
-.xi-k{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--peach-dk)}
-.xi-card h2{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.12;margin:12px 0 12px;letter-spacing:-.01em}
-.xi-card p{font-size:16px;color:var(--ink-soft);margin:0 0 24px}
-.xi-go{display:inline-block;font-weight:600;font-size:16px;background:var(--peach);color:#fff;padding:15px 32px;border-radius:100px;text-decoration:none}
-.xi-go:hover{background:var(--peach-dk)}
-.xi-t{font-size:12.5px;color:var(--ink-mute);margin-top:18px}
-@media (max-width:899px){#xi{display:none!important}}
-
-/* Inline CTA */
-.inline-cta { background:var(--cream); border:1px solid var(--rule); border-left:3px solid var(--peach); border-radius:0 14px 14px 0; padding:26px 28px; margin:2.4em 0; }
-.inline-cta .k { font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--peach-dk); }
-.inline-cta h3 { font-family:var(--serif); font-weight:600; color:var(--ink); font-size:22px; line-height:1.2; margin:8px 0 8px; }
-.inline-cta p { font-size:15.5px; color:var(--ink-soft); margin:0 0 16px; }
-.inline-cta a.go { display:inline-block; font-weight:600; font-size:15px; background:var(--peach); color:#fff; padding:12px 24px; border-radius:100px; text-decoration:none; }
-.inline-cta a.go:hover { background:var(--peach-dk); }
-.trust { font-size:13px; color:var(--ink-mute); margin-top:22px; }
-
-/* CTA band */
-.cta-band { background:var(--cream); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin-top:48px; }
-.cta-in { max-width:820px; margin:0 auto; padding:64px 32px; text-align:center; }
-.cta-in h2 { font-family:var(--serif); font-weight:600; font-size:clamp(28px,3.6vw,40px); line-height:1.1; letter-spacing:-0.01em; }
-.cta-in p { margin:16px auto 28px; max-width:560px; color:var(--ink-soft); }
-.btn { display:inline-block; font-weight:600; font-size:15.5px; padding:15px 30px; border-radius:100px; text-decoration:none; transition:all .2s; }
-.btn-peach { background:var(--peach); color:#fff; }
-.btn-peach:hover { background:var(--peach-dk); }
-.btn-ghost { border:1.5px solid var(--ink); color:var(--ink); margin-left:12px; }
-.btn-ghost:hover { background:var(--ink); color:var(--paper); }
 
 /* Related + cards */
 .related { max-width:1080px; margin:0 auto; padding:64px 32px 80px; }
@@ -217,13 +180,11 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
     <div class="nav-links">
       <a href="../../index.html#mentors">Mentors</a>
       <a href="../../index.html#curriculum">Curriculum</a>
-      <a href="../../index.html#pricing">Pricing</a>
       <a href="../../index.html#faq">FAQ</a>
       <a class="on" href="../../blog/">Blog</a>
     </div>
     <div class="nav-right">
       <a class="nav-login" href="https://www.onlinemodel.academy/login" target="_blank" rel="noopener">Log in</a>
-      <a class="nav-cta" data-cta="nav-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-much-does-it-cost-to-become-a-model__nav" target="_blank" rel="noopener">Enrol — $99</a>
     </div>
   </div>
 </nav>
@@ -319,12 +280,7 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
 <p>If you live outside a major market, you have a decision to make. Traveling for agency open calls, or eventually relocating for a contract, can run into the thousands. Many models start by submitting digitals online (free), signing with a local or "mother" agency in a smaller market, and only traveling once there is real interest. That sequence keeps travel spending tied to actual opportunity instead of hope.</p>
 <h3>Ongoing Upkeep: $100 to $400 Per Year</h3>
 <p>Skincare, haircuts, and basic grooming are real professional expenses for a model, the same way a chef maintains their knives. This does not mean expensive treatments. It means consistency. Budget modestly and skip anything marketed specifically "for models" at a premium price.</p>
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-much-does-it-cost-to-become-a-model__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
+
 <h2>What Should NEVER Cost Money</h2>
 <p>This section matters more than everything above it. The modeling industry attracts scams precisely because so many people want in and so few know how the business actually works. Learn these rules and you become very hard to rip off.</p>
 <h3>Legitimate Agencies Never Charge You Upfront</h3>
@@ -360,7 +316,7 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
 <p><strong>Typical cost: $3,000 to $6,000 or more</strong></p>
 <p>Traditional in-person modeling schools and conventions charge thousands for programs covering runway, posing, and etiquette. Here is what casting directors and agents will tell you plainly: a modeling school certificate carries no weight in a casting. Nobody has ever been booked because of one. Agencies evaluate your digitals, your walk, and how you take direction, not a diploma.</p>
 <p>That does not mean training itself is worthless. Knowing how to walk, pose, and handle a casting absolutely affects whether you get booked, and models who show up prepared stand out immediately. The problem with traditional schools is the price tag and the implied promise, not the idea of learning.</p>
-<p>This is exactly the gap <a href="../../index.html">Online Model Academy</a> was built to close. The full course is $99, a small fraction of what traditional schools charge, and it is taught by working casting directors and agents: the people who actually decide who gets booked, explaining what they look for. If it is not for you, there is a seven-day money-back guarantee.</p>
+<p>This is exactly the gap <a href="../../index.html">Online Model Academy</a> was built to close. It is taught by working casting directors and agents: the people who actually decide who gets booked, explaining what they look for.</p>
 <h2>How to Spend Your First $500 Wisely</h2>
 <p>If you are starting from zero, here is the order of operations insiders would give a friend:</p>
 <ol>
@@ -385,16 +341,8 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
 <p>Very nearly. Phone digitals are free, online agency submissions are free, TFP shoots are free, and free training resources exist, including our runway module. Your only unavoidable costs are getting yourself to castings and keeping a basic casting wardrobe.</p>
 <h2>The Bottom Line</h2>
 <p>Becoming a model should cost you hundreds, not thousands. Digitals, comp cards, smart testing, wardrobe, and travel are real expenses. Agency fees, guaranteed-placement packages, and $5,000 diplomas are not. The industry's actual gatekeepers, the casting directors and agents who book models every day, want to see clean photos, a trained walk, and professionalism. None of that requires going into debt.</p>
-<p>If you want training, the <a href="../../index.html">full Online Model Academy course</a> is $99, one payment: how to become a model, from the people who book them.</p>
+<p>The <a href="../../index.html">Online Model Academy course</a> teaches how to become a model, from the people who book them.</p>
 </main>
-<section class="cta-band">
-  <div class="cta-in">
-    <h2>Learn it from the people who book models</h2>
-    <p>Sixteen modules, twelve mentors, 81 lessons. One payment of $99, with a seven-day money-back guarantee.</p>
-    <a class="btn btn-peach" data-cta="end-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-much-does-it-cost-to-become-a-model__end" target="_blank" rel="noopener">Enrol — $99 →</a>
-    <div class="trust">12 industry mentors &middot; 16 modules &middot; Taught by working casting directors, runway producers and agents</div>
-  </div>
-</section>
 <section class="related">
   <h4>Keep reading</h4>
   <div class="cards"><a class="card" href="../how-to-become-a-model/">
@@ -428,11 +376,11 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
     <div class="ft-brand">
       <div style="margin-bottom:16px"><img src="../../assets/logo-white.svg" alt="Online Model Academy" style="height:26px"></div>
       <div class="tag">Learn how to become a model, from the people who book them. 12 industry professionals across 16 modules, taught by working casting directors, agents and runway producers.</div>
-      <a class="ft-cta" data-cta="footer-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-much-does-it-cost-to-become-a-model__footer" target="_blank" rel="noopener">All 16 modules · $99 →</a>
+      <a class="ft-cta" href="https://www.onlinemodel.academy/login" target="_blank" rel="noopener">Student log in →</a>
     </div>
     <div>
       <h5>Course</h5>
-      <ul><li><a href="../../index.html#curriculum">Curriculum</a></li><li><a href="../../index.html#mentors">Mentors</a></li><li><a href="../../index.html#pricing">Pricing</a></li><li><a href="../../index.html#faq">FAQ</a></li><li><a href="../../blog/">All 71 guides</a></li></ul>
+      <ul><li><a href="../../index.html#curriculum">Curriculum</a></li><li><a href="../../index.html#mentors">Mentors</a></li><li><a href="../../index.html#faq">FAQ</a></li><li><a href="../../blog/">All 71 guides</a></li></ul>
     </div>
     <div>
       <h5>Start here</h5>
@@ -458,40 +406,5 @@ src="https://www.facebook.com/tr?id=1026127672836232&ev=PageView&noscript=1"/></
     </div>
   </div>
 </footer>
-
-<div id="xi" role="dialog" aria-modal="true" aria-labelledby="xi-h" hidden>
-  <div class="xi-bd"></div>
-  <div class="xi-card">
-    <button class="xi-x" aria-label="Close">&times;</button>
-    <div class="xi-k">Before you go</div>
-    <h2 id="xi-h">All sixteen modules for $99</h2>
-    <p>Taught by the casting directors, agents and runway producers who book models. One payment, and seven days to change your mind.</p>
-    <a class="xi-go" data-cta="exit-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-much-does-it-cost-to-become-a-model__exit" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-    <div class="xi-t">12 industry mentors &middot; 16 modules &middot; Taught by working casting directors, runway producers and agents</div>
-  </div>
-</div>
-<script>
-(function(){
-  var m=document.getElementById('xi'); if(!m) return;
-  var shown=false;
-  function ga(n,p){ if(window.gtag) gtag('event',n,p||{}); }
-  function open(){
-    if(shown||window.innerWidth<900) return;
-    try{ if(sessionStorage.getItem('xi_seen')) return; sessionStorage.setItem('xi_seen','1'); }catch(e){}
-    shown=true; m.hidden=false; ga('exit_intent_shown',{article:'how-much-does-it-cost-to-become-a-model'});
-    var b=m.querySelector('.xi-x'); if(b) b.focus();
-  }
-  function close(){ m.hidden=true; }
-  document.addEventListener('mouseout',function(e){
-    if(!e.relatedTarget && !e.toElement && e.clientY<=0) open();
-  });
-  m.querySelector('.xi-x').addEventListener('click',close);
-  m.querySelector('.xi-bd').addEventListener('click',close);
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
-  document.querySelectorAll('[data-cta]').forEach(function(el){
-    el.addEventListener('click',function(){ ga('cta_click',{cta:el.getAttribute('data-cta'),article:'how-much-does-it-cost-to-become-a-model'}); });
-  });
-})();
-</script>
 </body>
 </html>

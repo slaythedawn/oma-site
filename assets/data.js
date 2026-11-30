@@ -9,7 +9,6 @@ window.OMA_DATA = {
     lessons: 81,
     modules: 16,
     campaigns: "475+",
-    priceCurrent: 99,
   },
 
   founderQuote: {
@@ -209,7 +208,6 @@ window.OMA_DATA = {
       { q: "Do I get a certificate?", a: "Yes. You'll receive a digital certificate when you finish, which you can include in your portfolio or online profiles." },
       { q: "Can I do it on my phone?", a: "Yes. It works perfectly on mobile — learn anytime, anywhere." },
       { q: "What if I need help during the course?", a: "You'll have access to community support and regular Q&A sessions, so you're never left wondering what to do next." },
-      { q: "Do you offer refunds?", a: "Yes, within seven days. If the course is not for you, email us within seven days of buying and we will refund you in full, as long as you have watched fewer than 15 of the lessons and have not been refunded before. The full conditions are in our terms." },
     ],
     parent: [
       { q: "What age should my child start modelling training?", a: "The optimal age depends on various factors including maturity, industry requirements, and career goals. Our parent guidance module covers age-appropriate training strategies and timing recommendations from industry professionals." },
@@ -220,7 +218,6 @@ window.OMA_DATA = {
       { q: "What are the legal requirements for child models?", a: "Child modelling regulations are complex and vary by location. Our comprehensive legal guidance covers NSW-specific requirements plus national and international standards, ensuring full compliance and protection for your child's career." },
       { q: "How do I balance modelling with my child's education?", a: "Balancing education and modelling careers requires strategic planning and knowledge of available options. Our parent guidance module covers educational alternatives, legal requirements, and strategies used by successful modelling families to maintain academic excellence." },
       { q: "How are earnings managed for child models?", a: "Child model earnings management involves strict legal guidelines and financial planning strategies. Our business training module covers trust accounts, tax obligations, and financial protection strategies for your child's modelling career." },
-      { q: "How much does professional modelling training cost?", a: "Professional modelling training varies significantly by program quality and comprehensiveness. Our course provides exceptional value compared to traditional alternatives, offering complete industry training and ongoing support for one payment." },
       { q: "How do I prepare my child for rejection in modelling?", a: "Building resilience and emotional preparation for the modelling industry requires specialised strategies. Our comprehensive training includes psychological preparation techniques and resilience-building methods used by successful modelling families." },
     ],
   },
@@ -252,7 +249,7 @@ window.OMA_DATA = {
     ],
     result: {
       title: "We built this course for you.",
-      body: "Based on your answers, the full programme covers exactly what's blocking you — portfolio, castings, contracts, and the agency-side knowledge most courses skip. All 16 modules are $99, one payment, with a seven-day money-back guarantee.",
+      body: "Based on your answers, the full programme covers exactly what's blocking you — portfolio, castings, contracts, and the agency-side knowledge most courses skip.",
     },
   },
 
