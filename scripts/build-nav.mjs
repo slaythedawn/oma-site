@@ -24,13 +24,11 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const verifyOnly = process.argv.includes('--verify');
 
 const KAJABI = 'https://www.onlinemodel.academy';
-const PAID_OFFER = 'iJxLGaoD';
 
 /** The links, in order. `anchor` ones only exist on the homepage. */
 const LINKS = [
   { href: '#mentors', label: 'Mentors', anchor: true },
   { href: '#curriculum', label: 'Curriculum', anchor: true },
-  { href: '#pricing', label: 'Pricing', anchor: true },
   { href: '#faq', label: 'FAQ', anchor: true },
   { href: 'blog/', label: 'Blog' },
 ];
@@ -55,9 +53,7 @@ const CSS = `${CSS_BEGIN}
 .nav-right { display: flex; align-items: center; gap: 18px; }
 .nav-login { font-size: 13px; font-weight: 500; color: var(--ink-soft); text-decoration: none; transition: color .2s; }
 .nav-login:hover { color: var(--ink); }
-.nav-cta { font-size: 13px; font-weight: 600; padding: 10px 20px; border-radius: 100px; background: var(--ink); color: var(--paper); text-decoration: none; transition: background .2s; }
-.nav-cta:hover { background: var(--peach-dk); }
-@media (max-width: 820px) { .nav-links { display: none; } .nav-cta { padding: 8px 16px; font-size: 12px; } .nav-right { gap: 12px; } .nav-login { font-size: 12px; } }
+@media (max-width: 820px) { .nav-links { display: none; } .nav-right { gap: 12px; } }
 ${CSS_END}`;
 
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -97,7 +93,7 @@ const SCRIPT =
   `var f=function(){n.classList.toggle('scrolled',window.scrollY>8);};` +
   `f();window.addEventListener('scroll',f,{passive:true});})();</script>`;
 
-function nav({ prefix, home, logoHref, isBlog, ctaHref, ctaAttrs }) {
+function nav({ prefix, home, logoHref, isBlog }) {
   const links = LINKS.map((l) => {
     const href = l.anchor ? `${home}${l.href}` : `${prefix}${l.href}`;
     const on = !l.anchor && isBlog ? ' class="on"' : '';
@@ -112,7 +108,6 @@ function nav({ prefix, home, logoHref, isBlog, ctaHref, ctaAttrs }) {
     </div>
     <div class="nav-right">
       <a class="nav-login" href="${KAJABI}/login" target="_blank" rel="noopener">Log in</a>
-      <a class="nav-cta"${ctaAttrs} href="${ctaHref}" target="_blank" rel="noopener">Enrol — $99</a>
     </div>
   </div>
 </nav>
@@ -146,15 +141,9 @@ for (const page of targets) {
       ? 'blog-index'
       : (page.match(/^blog\/([^/]+)\/index\.html$/)?.[1] ?? null);
 
-  // The homepage nav CTA deliberately carries no UTMs, matching how its other
-  // CTAs are tagged; every other page keeps its own utm_content so nav enrols
-  // stay attributable to the article that drove them.
-  const ctaHref = slug
-    ? `${KAJABI}/offers/${PAID_OFFER}?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=${slug}__nav`
-    : `${KAJABI}/offers/${PAID_OFFER}`;
-  const ctaAttrs = slug ? ' data-cta="nav-enrol"' : '';
-
-  const rendered = nav({ prefix, home, logoHref, isBlog: slug !== null, ctaHref, ctaAttrs });
+  // The course is off sale, so the nav carries no enrol button: only the
+  // section links and the student log in.
+  const rendered = nav({ prefix, home, logoHref, isBlog: slug !== null });
 
   let updated = markedMarkup.test(original)
     ? original.replace(markedMarkup, rendered)

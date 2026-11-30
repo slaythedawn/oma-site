@@ -60,13 +60,6 @@ export const money = [
 <p>What this means in practice: the shoot happens, the agency or you invoice the client, the client's accounts payable department processes it on its own schedule, and only then does money move toward you. A quoted day rate is not a same-week payment, and budgeting as though it were is one of the most common financial mistakes early-career models make.</p>
 <p>What is not normal: a client who goes quiet past their stated terms, an agency that cannot tell you when a specific job was invoiced, or terms that were never actually specified before you agreed to the job. Ask "what are the terms on this one" before you accept a booking, not while you are waiting on it.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-to-get-paid-as-a-model__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>Getting Paid in Vouchers or Trade, Not Cash</h2>
 <p>Early in a career, plenty of legitimate work pays in something other than money. Test shoots, TFP (time for print) collaborations, and some editorial arrangements pay in images for your book instead of a fee. That is a normal, even necessary, part of building a portfolio when you have no tearsheets yet, and it is not a red flag by itself.</p>
 <p>It becomes one when the pattern never changes. A model still being offered "exposure" instead of a rate after a year of steady bookings, or an agency or school that only ever offers trade for work it should be paying for, is a sign of how the arrangement is designed to stay, not a normal stage of a career. Trade should visibly shrink as your book grows, not stay fixed while your experience grows around it.</p>
@@ -163,13 +156,6 @@ export const money = [
 
 <h3>Freelance work</h3>
 <p>Pay structure is identical, minus the agency taking a cut. A freelancer negotiating directly with a local photographer or small brand keeps everything they are quoted. What freelancers give up is access to the clients paying the largest usage fees, which mostly book through agencies. Our <a href="../how-to-become-a-freelance-model/">freelance modeling guide</a> covers rate-setting in detail.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-much-do-models-make__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>What Your Agency Takes, and Why</h2>
 <p>Standard US agency commission runs around 20 percent of what you earn, deducted from your fee rather than charged to you upfront. Many agencies also charge the client a separate booking fee, which does not reduce your pay at all, it is a cost the client absorbs for access to the agency's roster.</p>

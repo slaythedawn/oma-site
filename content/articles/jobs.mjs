@@ -79,13 +79,6 @@ export const jobs = [
 <h3>Social and UGC content</h3>
 <p>Content built for a brand's own feed or ad account rather than a set-based shoot, often filmed by the model alone on a phone. Paid per finished piece rather than a day rate, and open to models with no following at all. Our <a href="../how-to-become-a-ugc-model/">UGC modeling guide</a> covers what actually gets booked and how the pay works.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modeling-jobs__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>How the Money Works</h2>
 <p>This is the part almost every new model gets wrong, and it costs them real money.</p>
 <p>A booking has two components:</p>
@@ -117,7 +110,7 @@ ${scamSection}
 <li>Comes prepared — nails clean, hair as briefed, own basics in the bag.</li>
 <li>Pleasant to the whole crew, not just the client.</li>
 </ul>
-<p>None of that is glamorous, and all of it is why some models work constantly while equally photogenic ones do not. It is also learnable, which is the point of our course. The runway module with Jack Bedwani, who choreographs shows for Calvin Klein, Coach and Charlotte Tilbury, is five lessons of it, inside a $99 course.</p>
+<p>None of that is glamorous, and all of it is why some models work constantly while equally photogenic ones do not. It is also learnable, which is the point of our course. The runway module with Jack Bedwani, who choreographs shows for Calvin Klein, Coach and Charlotte Tilbury, is five lessons of it.</p>
 `,
   },
 
@@ -185,13 +178,6 @@ ${scamSection}
 <li><b>Are you easy?</b> Prompt, prepared, pleasant to the person on the door. Bookers ask that person afterwards more often than anyone expects.</li>
 </ul>
 <p>Our guide to <a href="../what-do-modeling-agencies-look-for/">what agencies look for</a> goes deeper on the criteria behind the decision.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=open-casting-call__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>What to Bring and Wear</h2>
 <h3>Bring</h3>

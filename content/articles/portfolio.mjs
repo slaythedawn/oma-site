@@ -62,13 +62,6 @@ export const portfolio = [
 </ul>
 <p>If a client can only remember one thing about you, it will be this image. Choose it accordingly — and choose the one that looks most like you on an ordinary day, not the most flattering one ever taken of you. A relaxed, well-controlled expression photographs better than an intense one; our <a href="../model-poses/">guide to posing like a model</a> covers exactly what to do with your chin, shoulders and eyes to get there.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=model-comp-card__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>The Back</h2>
 <p>Three to five images plus your stats. The images should demonstrate range without repeating each other:</p>
 <ul>
@@ -189,13 +182,6 @@ export const portfolio = [
 <h3>A contact route that keeps you safe</h3>
 <p>Your agency's details if you are represented. A dedicated work email if you are not. Never your phone number, never your home address, and nothing that identifies your suburb, your gym or your regular routine.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=model-portfolio-website__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What to Leave Out</h2>
 <ul>
 <li><b>Every photo you have ever taken.</b> Curation is the product.</li>
@@ -293,13 +279,6 @@ export const portfolio = [
 <h3>Special skills</h3>
 <p>The section that actually gets a resume read twice. Anything that affects what you can be booked for: competitive swimming, a specific sport, dance training, horseback riding, a second or third language, a driver's licence if a job might need one. Vague entries like "outgoing personality" do not belong here. Bookable, specific skills do.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modeling-resume__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What to Leave Off</h2>
 <ul>
 <li><b>An objective or summary statement.</b> Nobody hiring a model reads one, and it uses space your stats and credits should have.</li>
@@ -384,13 +363,6 @@ export const portfolio = [
 
 <h3>Shoulders and the turn</h3>
 <p>Squaring both shoulders directly at the lens flattens your whole frame and is one of the clearest tells of an inexperienced subject. Turn one shoulder slightly back from the other, angle your torso a few degrees off the camera, and let your face turn back toward the lens. That small offset is where most of the "editorial" quality in a photo actually comes from, more than any expression choice.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=model-poses__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>Posing Changes With the Category</h2>
 <p>There is no single correct pose, because different categories are casting for different things. Our <a href="../types-of-modeling/">guide to the types of modeling</a> covers the categories in full; here is what changes in front of the camera specifically:</p>
@@ -482,13 +454,6 @@ export const portfolio = [
 <li><b>A retouch level you could stand next to.</b> If a client meets you in person and you look meaningfully different from your headshot, that gap costs trust, not just this booking but the next one too.</li>
 </ul>
 <p>Everything else, the lens, the studio, the exact software used to edit, is a photographer's concern, not yours. A phone shot with clean light and no filter beats a technically superior photo that hides who you actually are.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modeling-headshots__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>Commercial Headshot vs. Fashion Headshot</h2>
 <p>This is the split that trips up more beginners than any lighting or wardrobe question, because the correct answer to "how should I look" is genuinely different depending on the register you are shooting for.</p>
@@ -596,13 +561,6 @@ export const portfolio = [
 
 <h3>Light</h3>
 <p>You can do more with light than with any pose. Soft, even daylight, such as a window with a sheer curtain or open shade outdoors, flatters almost everyone. Harsh overhead light throws shadows under the eyes and nose. Light coming from directly behind you silhouettes your face. Turn so the window is in front of you or slightly to the side and most problems ease.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-to-be-photogenic__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>Expression Is Specific to the Job</h2>
 <p>There is no single photogenic face, because different work asks for different things. A commercial client wants warmth and approachability, so an easy, eyes-first smile photographs best. A fashion or straight shot usually wants a calm, neutral look so an agent can see your features clearly. Our guide to <a href="../modeling-headshots/">modeling headshots</a> explains how those two expressions differ and why working portfolios carry both.</p>
@@ -714,13 +672,6 @@ export const portfolio = [
 <li><b>Wrap.</b> Thank everyone, confirm what happens next and ask when you can expect images or payment.</li>
 </ol>
 <p>The biggest surprise for new models is the pace. Shooting is quick and repetitive, and most frames are variations on a small number of moves. The skill is staying fresh through that repetition.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=what-to-expect-at-a-model-photoshoot__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>How to Be Easy to Work With</h2>
 <p>Photographers and bookers remember the people who made the day smoother. That comes down to a few habits.</p>

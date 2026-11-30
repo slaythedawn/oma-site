@@ -75,13 +75,6 @@ export const commercial = [
 
 ${whatAgenciesThink}
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modeling-classes__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>The Three Kinds of Training, Honestly Compared</h2>
 <h3>In-person classes and workshops</h3>
 <p><b>Best for:</b> physical coaching — walking, posing, movement — where live correction genuinely beats video.</p>
@@ -120,7 +113,7 @@ ${whatAgenciesThink}
 
 <h2>What We Do</h2>
 <p>Online Model Academy is an online course taught by working casting directors, agents, a fashion week producer and an industry lawyer. It covers the knowledge half thoroughly and makes no claim to get you signed, because no course can.</p>
-<p>The runway module with Jack Bedwani, who choreographs shows for Calvin Klein, Coach and Charlotte Tilbury, is five lessons of the sixteen modules, and with a seven-day money-back guarantee you can judge whether the teaching is worth it to you.</p>
+<p>The runway module with Jack Bedwani, who choreographs shows for Calvin Klein, Coach and Charlotte Tilbury, is five lessons of the sixteen modules.</p>
 `,
   },
 
@@ -189,13 +182,6 @@ ${whatAgenciesThink}
 
 ${whatAgenciesThink}
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=modeling-schools__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What a Legitimate School Looks Like</h2>
 <p>They do exist. The honest ones share traits:</p>
 <ul>
@@ -230,7 +216,7 @@ ${whatAgenciesThink}
 <li>Find real agencies and verify them — our guide to <a href="../modeling-agencies-near-me/">finding a genuine agency</a> has the checklist.</li>
 <li>Submit exactly what each one asks for, and go to open calls.</li>
 </ol>
-<p>If you then decide training would help, <a href="../modeling-classes/">our guide to modeling classes</a> covers how to judge one. And our own course is $99 for all sixteen modules, with a seven-day money-back guarantee, so you can assess the teaching without much at stake.</p>
+<p>If you then decide training would help, <a href="../modeling-classes/">our guide to modeling classes</a> covers how to judge one.</p>
 `,
   },
 ];

@@ -67,13 +67,6 @@ export const typesOfWork = [
 <p>Print and commercial work is booked more or less year-round. Runway is seasonal and concentrated: fashion weeks cluster into a few frantic weeks a year in a handful of cities, and most of a runway model's income for the season is earned in that window. Between seasons, many runway models work commercial or print jobs to fill the calendar, and agencies expect this.</p>
 <h3>The casting-to-booking ratio</h3>
 <p>Runway castings move fast and reject harder than almost any other category. A single show might see two or three hundred models walk for a casting director in a day for twenty or thirty confirmed spots. It is not personal, and it is rarely about how you looked. It is a fit exercise: does this specific person, in this specific sample garment, read the way the designer wants the whole line-up to read.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=runway-model__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 <h2>The Different Kinds of Runway Work</h2>
 <p>"Runway model" gets used as one term for several distinct jobs, and knowing which one you are actually being booked for changes what to expect.</p>
 <ul>
@@ -169,13 +162,6 @@ export const typesOfWork = [
 <p>Fashion runway works within a narrow height and proportion range because sample garments are cut to one set of measurements. Commercial has no comparable universal rule, because there is no universal product. A casting for a grandparent in a pharmacy ad, a casting for a teenager in a phone case ad, and a casting for a construction worker in a tool brand's campaign all book completely different bodies, ages and looks, and all three are commercial work. This is the single biggest reason commercial employs so many more working models than fashion: the range of what "books" is genuinely wide, rather than narrow with rare exceptions.</p>
 <h3>How the work is judged</h3>
 <p>A fashion casting director is judging whether you disappear into the clothes and carry a specific walk or silhouette. A commercial casting director is judging something closer to relatability on camera: can you look natural rather than posed, can you convey a specific, ordinary emotion, warmth, mild surprise, quiet competence, on command and repeatably, and do you read as a real person a stranger would trust. It is a different skill from a runway walk, and it is arguably harder to fake, because the entire brief is "look like you are not performing."</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=what-is-commercial-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>What Commercial Work Actually Looks Like</h2>
 <p>"Commercial" covers more ground than most beginners expect. In practice, the bookings a casting director actually runs fall into a handful of recurring types:</p>
@@ -309,13 +295,6 @@ export const typesOfWork = [
 <h3>Freelance</h3>
 <p>Not a look or a client type, a way of working: booking directly with clients and photographers instead of, or alongside, an agency. A freelancer keeps the full rate they negotiate rather than paying agency commission, at the cost of the largest national clients, who mostly book through agencies. Our <a href="../how-to-become-a-freelance-model/">freelance modeling guide</a> covers rate-setting and finding legitimate work directly. A specific, growing corner of this lane is social-native brand content: our <a href="../how-to-become-an-instagram-model/">guide to becoming an Instagram model</a> covers what those bookings actually pay for, and how the job differs from influencing. A closely related but distinct lane is <a href="../how-to-become-a-ugc-model/">UGC modeling</a>, content built to look even more unscripted and personal, handed off to run through the brand's own channels rather than a branded post on the model's own feed.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=types-of-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What Beginners Usually Get Wrong About Categories</h2>
 <p>Three mistakes show up in almost every new submission a booker sees, and all three are fixable before you ever walk into an agency.</p>
 <ul>
@@ -395,13 +374,6 @@ export const typesOfWork = [
 
 <h2>Fashion Modeling Is Not the Same as Runway Modeling</h2>
 <p>This is worth stating plainly, because it is the most common mix-up beginners bring to a first agency meeting: runway is one channel inside fashion modeling, not another name for it. A fashion model who books editorial and campaign work steadily and never walks a show is not doing a lesser or incomplete version of the job; they are doing a large, normal share of it. Our guide to <a href="../runway-model/">what a runway model actually does</a> covers the live-show discipline specifically, the height requirement, the seasonal booking pattern, the backstage pace. Everything below is about the wider category that discipline sits inside.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=what-is-fashion-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>The Channels Inside Fashion Modeling</h2>
 <ul>
@@ -502,13 +474,6 @@ export const typesOfWork = [
 <h3>Simpler production, smaller crew</h3>
 <p>Many ecommerce shoots run lean: a photographer, a stylist handling the volume of garment changes, sometimes no separate hair and makeup team at all, especially for brands shooting a large seasonal range on a tight budget. It is a less glamorous set than a campaign, and a genuinely useful place for a new model to learn to work fast and take direction without needing months of prior experience.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=ecommerce-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What Actually Gets You Booked</h2>
 <h3>Measurements that match the brand's sample size</h3>
 <p>Same logic as any commercial casting: a retailer photographs its actual sample garments, so a model whose measurements sit close to that size books more consistently than one who simply looks right in photos but does not fit the sample cleanly. Send honest, current measurements, height, bust or chest, waist, hips, dress or suit size, shoe size, the same numbers every board asks for.</p>
@@ -603,13 +568,6 @@ export const typesOfWork = [
 <h3>Longer days, shorter bookings</h3>
 <p>A typical photo shoot call runs a handful of hours around one or two setups. A trade show day runs the full length of the exhibition floor's open hours, often eight to ten hours on your feet, for however many days the show runs. It is genuinely different physical work, closer to a long retail or hospitality shift than a shoot.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=promotional-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What Actually Gets You Booked</h2>
 <h3>Genuine ease talking to strangers, all day</h3>
 <p>The single most important trait. A booth model who visibly enjoys the conversation, rather than tolerating it, is who gets rebooked for the next show. This is not something you can fake convincingly for eight hours, so it is worth being honest with yourself about whether this specific lane suits you before you submit.</p>
@@ -703,13 +661,6 @@ export const typesOfWork = [
 <h3>Not the same as lifestyle modeling</h3>
 <p>The two get confused constantly because the on-camera style looks almost identical: natural, candid, real-life moments rather than a posed beauty shot. The difference is who is paying for the shoot and when. A stock shoot has no client at all at the time you are photographed, since the whole point is a library reselling the same image to many unrelated buyers later. <a href="../lifestyle-modeling/">Lifestyle modeling</a> is the opposite: a single brand commissions the shoot for its own specific campaign, usually on location rather than in a studio, and the resulting images are not resold to anyone else afterward.</p>
 
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=stock-photo-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
-
 <h2>What Actually Gets You Booked</h2>
 <h3>A genuinely relaxed, repeatable presence</h3>
 <p>The single most valuable trait. A stock casting photographer needs the same person to laugh, think and react convincingly across dozens of frames without looking like they are performing for a camera. Models who look natural rather than posed book the most repeat work.</p>
@@ -798,13 +749,6 @@ export const typesOfWork = [
 <p>Our guide to <a href="../ecommerce-modeling/">ecommerce modeling</a> covers a specific job: the on-model photo for a retailer's own website or marketplace listing. Modeling directly for a brand can include that same kind of shoot, but it also covers the brand's social content, seasonal campaign imagery and in-person open calls, work that is broader than a single product listing. Ecommerce modeling is a type of shoot; going direct to a brand is a route in that can lead to several different kinds of shoots for the same company.</p>
 <h3>Cast on fit with the brand's actual customer, not a fashion-board standard</h3>
 <p>A traditional agency board often screens against fairly narrow height and proportion standards. A consumer brand casting its own models is usually trying to represent the actual range of people who buy its clothes, so the net is often wider on age, body type, height and background than a fashion-agency board would apply.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=how-to-become-a-model-for-clothing-brands__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>What Actually Gets You Booked</h2>
 <h3>Measurements or sizing that match what the brand actually stocks</h3>
@@ -896,13 +840,6 @@ export const typesOfWork = [
 <p><a href="../ecommerce-modeling/">Ecommerce modeling</a> answers one plain question: how does this actual garment look on a real body. It is shot fast, against a simple background, changing outfits dozens of times in a day. Lifestyle modeling builds a small scene instead, a setting, props, sometimes other models playing a family or a couple, and the product or brand message sits inside that scene rather than being the entire point of the frame.</p>
 <h3>On location, not in a studio</h3>
 <p>Most lifestyle shoots happen somewhere that looks like a real place a customer would actually be: a rented house, a real kitchen, an outdoor park, a car, an office. That means longer shoot days, more setup and reset time between takes, and a genuinely different kind of stamina than a studio session, holding a natural, unforced presence for hours in a real environment rather than a controlled one.</p>
-
-<aside class="inline-cta">
-  <div class="k">The full course</div>
-  <h3>All 16 modules for $99</h3>
-  <p>Taught by the casting directors, agents and runway producers who book models. One payment, no subscription, and a seven-day money-back guarantee.</p>
-  <a class="go" data-cta="inline-enrol" href="https://www.onlinemodel.academy/offers/iJxLGaoD?utm_source=blog&utm_medium=article&utm_campaign=enrol_99&utm_content=lifestyle-modeling__inline" target="_blank" rel="noopener">Enrol — $99 &rarr;</a>
-</aside>
 
 <h2>Who Actually Books This Work</h2>
 <p>A short list of client categories accounts for most of the lifestyle-casting budget in the industry:</p>
